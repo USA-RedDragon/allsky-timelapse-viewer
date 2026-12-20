@@ -2,5 +2,13 @@
     "$schema": "https://docs.renovatebot.com/renovate-schema.json",
     "extends": [
         "local>USA-RedDragon/renovate-configs"
+    ],
+    "packageRules": [
+        {
+            "description": "needs TypeScript 6; drop when TS moves to 6",
+            "matchManagers": ["npm"],
+            "matchPackageNames": ["@vitest/eslint-plugin"],
+            "allowedVersions": "<1.6.28"
+        }
     ]
 }
